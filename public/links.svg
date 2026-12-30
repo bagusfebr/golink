@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 126">
+<defs>
+<linearGradient id="a" x2=".4" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#eaf7ff"/><stop offset=".73" stop-color="#98ccff"/><stop offset="1" stop-color="#faffff"/></linearGradient>
+<linearGradient id="b" x2=".3" y2="1"><stop stop-color="#c0edff"/><stop offset=".38" stop-color="#52c6ff"/><stop offset=".72" stop-color="#208aff"/><stop offset="1" stop-color="#6adaff"/></linearGradient>
+<linearGradient id="side"><stop stop-color="#bdeaff"/><stop offset=".3" stop-color="#5990ee"/><stop offset=".6" stop-color="#3368c9"/><stop offset="1" stop-color="#9cdaff"/></linearGradient>
+<g id="left" stroke-width="14" fill="none"><rect y="5" width="84" x="-73" height="42" rx="21" stroke="url(#side)"/><rect width="84" x="-73" height="42" rx="21" stroke="url(#a)"/></g>
+<clipPath id="cut"><path d="M-35 -16h58v33h-58z"/></clipPath>
+<path id="star" fill="#fff" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10"/>
+</defs>
+<g transform="translate(132 64) rotate(-27) scale(1 .94) translate(0 -21)">
+<use href="#left"/><g stroke-width="14" fill="none"><rect y="5" width="84" x="-11" height="42" rx="21" stroke="#1059d9"/><rect width="84" x="-11" height="42" rx="21" stroke="url(#b)"/></g>
+<use href="#left" clip-path="url(#cut)"/>
+</g>
+<use href="#star" transform="translate(75 27) scale(.9)"/><use href="#star" transform="translate(204 89) scale(.7)"/><use href="#star" transform="translate(221 79) scale(.36)"/><use href="#star" transform="translate(45 69) scale(.4)"/>
+</svg>

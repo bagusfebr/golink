@@ -1,0 +1,28 @@
+{
+  "name": "golink",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.16.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "setup": "node scripts/setup.mjs",
+    "db:local": "wrangler d1 migrations apply DB --local",
+    "dev": "npm run build && npm run db:local && wrangler dev --local --port 8787 --inspector-port 0",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "deploy": "npm run build && node scripts/check.mjs && wrangler d1 migrations apply DB --remote && wrangler deploy"
+  },
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "qrcode.react": "4.2.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0",
+    "prettier": "3.6.2",
+    "wrangler": "4.92.0"
+  }
+}
